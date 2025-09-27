@@ -19,7 +19,7 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-   background-color: #B300A7; /* B3 = 70% opaco */
+   background-color: #8000B3; /* B3 = 70% opaco */
     z-index: 100;
 }
 
@@ -64,7 +64,7 @@ header {
     top: 70px;
     left: 0;
     width: 100%;
-   background-color: #B300A7; /* B3 = 70% opaco */
+   background-color: #8000B3; /* B3 = 70% opaco */
     flex-direction: column;
     align-items: center;
     padding: 20px 0;
@@ -152,7 +152,7 @@ header {
 .pulsing-btn {
     display: inline-block;
     padding: 15px 30px;
-    background-color: #B300A7;
+    background-color: #8000B3;
     color: white;
     text-decoration: none;
     border-radius: 50px;
@@ -316,7 +316,7 @@ header {
 }
 
 .copy-btn {
-    background-color: #B300A7;
+    background-color: #8000B3;
     color: white;
 }
 
@@ -337,7 +337,7 @@ header {
     display: none;
     margin-top: 20px;
     padding: 15px;
-    background-color: #B300A7;
+    background-color: #8000B3;
     color: white;
     border-radius: 5px;
 }
@@ -441,7 +441,7 @@ header {
 
 .faq-question {
     padding: 20px;
-    background-color: #B300A7;
+    background-color: #8000B3;
     color: white;
     cursor: pointer;
     display: flex;
@@ -451,7 +451,7 @@ header {
 }
 
 .faq-question:hover {
-    background-color: #B300A7;
+    background-color: #8000B3;
 }
 
 .faq-question h3 {
@@ -490,7 +490,7 @@ header {
 
 /* Active state */
 .faq-item.active .faq-question {
-    background-color: #B300A7;
+    background-color: #8000B3;
 }
 
 .faq-item.active .faq-answer {
@@ -553,7 +553,7 @@ header {
     display: block;
     width: 100px;
     height: 4px;
-    background-color: #B300A7;
+    background-color: #8000B3;
     margin: 15px auto 0;
 }
 
@@ -581,7 +581,7 @@ header {
 
 .image-caption {
     padding: 15px;
-    background-color: #B300A7;
+    background-color: #8000B3;
     color: white;
     text-align: center;
     font-weight: bold;
@@ -604,7 +604,7 @@ header {
 }
 
 .bio-subtitle {
-    color: #B300A7;
+    color: #8000B3;
     margin-bottom: 15px;
     font-size: 1.4rem;
     position: relative;
@@ -619,7 +619,7 @@ header {
     transform: translateY(-50%);
     width: 8px;
     height: 8px;
-    background-color: #B300A7;
+    background-color: #8000B3;
     border-radius: 50%;
 }
 
@@ -644,7 +644,7 @@ header {
 
 .bio-text li::before {
     content: '•';
-    color: #B300A7;
+    color: #8000B3;
     position: absolute;
     left: 0;
     font-weight: bold;
@@ -807,7 +807,7 @@ header {
 .galeria-btn {
     display: inline-block;
     padding: 12px 30px;
-    background-color: #B300A7;
+    background-color: #8000B3;
     color: white;
     text-decoration: none;
     border-radius: 50px;
@@ -937,7 +937,7 @@ header {
     transform: translateX(-50%);
     width: 80px;
     height: 3px;
-    background-color: #B300A7;
+    background-color: #8000B3;
 }
 
 .newsletter-subtitle {
@@ -990,7 +990,7 @@ header {
     font-size: 0.9rem;
     color: white;
     margin-top: 15px;
-    background-color: #B300A7;
+    background-color: #8000B3;
     padding: 7px 10px;
     border-radius: 20px;
 }
@@ -1014,7 +1014,7 @@ header {
 
 .newsletter-btn {
     padding: 15px 30px;
-    background-color: #B300A7;
+    background-color: #8000B3;
     color: white;
     border: none;
     border-radius: 50px;
@@ -1080,7 +1080,7 @@ header {
 
 /* Footer Styles */
 .site-footer {
-    background-color: #B300A7;
+    background-color: #8000B3;
     color: #ecf0f1;
     padding: 60px 0 0;
     font-size: 15px;
@@ -1289,7 +1289,7 @@ header {
     left: 0;
     width: 100%;
     height: 5px;
-    background-color: #B300A7;
+    background-color: #8000B3;
 }
 
 .psd-afro-content {
@@ -1332,7 +1332,7 @@ header {
     left: 0;
     width: 60px;
     height: 4px;
-    background-color: #B300A7;
+    background-color: #8000B3;
 }
 
 .psd-afro-subtitle {
